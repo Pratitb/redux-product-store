@@ -5,7 +5,7 @@ export interface DropdownOpt {
     value: string
 }
 
-export interface Product {
+export interface ProductKeys {
     id: number,
     name: string,
     category: string,
@@ -13,6 +13,7 @@ export interface Product {
     rating: number,
     reviews: number
     image: string
+    quantity: number
 }
 
 export interface MenuLink {
