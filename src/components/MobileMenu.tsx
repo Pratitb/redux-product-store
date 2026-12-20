@@ -11,7 +11,7 @@ const MobileMenu = () => {
             {menuLinks.map(ml => {
                 const Icon = ml.icon
                 return (
-                    <div className='flex flex-col items-center' onClick={() => handleRouting(ml.route)}>
+                    <div key={ml.name} className='flex flex-col items-center cursor-pointer' onClick={() => handleRouting(ml.route)}>
                         <Icon size={16} />
                         <p className='text-sm capitalize'>{ml.name}</p>
                     </div>
