@@ -1,7 +1,7 @@
 import { SearchSparkles } from "lucide-react"
 
 interface SearchProps {
-    getActionFn: () => void
+    getActionFn: (search: React.ChangeEvent<HTMLInputElement>) => void
 }
 const Search = ({ getActionFn }: SearchProps) => {
     return (

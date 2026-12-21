@@ -1,4 +1,4 @@
-import { Home, ShoppingCart, User } from "lucide-react";
+import { Home, ShoppingCart } from "lucide-react";
 import type { DropdownOpt, MenuLink, ProductKeys } from "./types";
 
 export const categories: DropdownOpt[] = [
@@ -55,9 +55,4 @@ export const menuLinks: MenuLink[] = [
         route: '/cart',
         icon: ShoppingCart
     },
-    {
-        name: 'profile',
-        route: '/profile',
-        icon: User
-    }
 ]
