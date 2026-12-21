@@ -14,9 +14,7 @@ const cartSlice = createSlice({
     initialState,
     reducers: {
         addItem: (state, action) => {
-            console.log(action)
-            const checkItem = state.shortlistedItems.find(i => i.id === action.payload)
-            console.log(checkItem)
+            const checkItem = state.shortlistedItems.find(i => i.id === action.payload.id)
             if (checkItem) {
                 checkItem.quantity += 1
             }
@@ -27,11 +25,8 @@ const cartSlice = createSlice({
         decrementItem: (state, action) => {
             const findItem = state.shortlistedItems.find(i => i.id === action.payload)
             if (findItem) {
-                if (findItem.quantity === 1) {
-                    state.shortlistedItems = state.shortlistedItems.filter(i => i.id !== action.payload)
-                } else {
-                    findItem.quantity -= 1
-                }
+                if (findItem.quantity > 1) findItem.quantity -= 1
+                else state.shortlistedItems = state.shortlistedItems.filter(i => i.id !== action.payload)
             }
         },
         incrementItem: (state, action) => {
