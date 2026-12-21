@@ -12,7 +12,7 @@ const Cart = () => {
             {cartItems.map(ci => {
                 const itemCost = ci.price * ci.quantity
                 return (
-                    <CartItem key={ci.name} image={ci.image} name={ci.name} cost={itemCost} quantity={ci.quantity} getRemoveFn={() => dispatch(removeItem((ci.id)))} />
+                    <CartItem key={ci.name} id={ci.id} image={ci.image} name={ci.name} cost={itemCost} quantity={ci.quantity} getRemoveFn={() => dispatch(removeItem((ci.id)))} />
                 )
             })}
         </div>

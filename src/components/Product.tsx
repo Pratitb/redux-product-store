@@ -17,7 +17,7 @@ const Product = ({ product }: ProductProps) => {
     return (
         <div className="flex flex-col max-w-[47%] common-border px-2 py-2 pb-4 bg-gray-50">
             <img src={product.image} alt="" className="rounded-lg" />
-            <div className="mt-3 min-h-25 flex-1">
+            <div className="my-4 min-h-25 flex-1">
                 <p className="font-semibold text-gray-400">{product.name}</p>
                 <p className="font-semibold">&#8377;{product.price}</p>
                 <div className="flex items-center leading-3 gap-1 mt-3 text-gray-400">
